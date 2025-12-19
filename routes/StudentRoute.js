@@ -25,14 +25,15 @@ route.post('/login',async (rq, rs) => {
         else errormsg = "Both name and password"
         return rs.json({ message: `${errormsg} WRONG` })
 
-    }
+}
     catch (e) {
         rs.json({ message: e.message })
     }
 })
 
 route.get('/getallfriend',async (rq, rs) => {
-    try {
+    try 
+    {
         // const { token } = rq.cookies;
         // if(!token) rs.json("No Token Found")
         // console.log(token)
